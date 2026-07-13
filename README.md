@@ -212,49 +212,6 @@ The dataset contains customer demographics, subscription details, billing inform
 
 
 
-\---
-
-
-
-\## 📁 Project Structure
-
-
-
-```text
-
-Customer-Retention-Analysis/
-
-│
-
-├── dataset/
-
-│   └── WA\_Fn-UseC\_-Telco-Customer-Churn.csv
-
-│
-
-├── dashboard/
-
-│   └── Customer\_Retention\_Analysis\_Dashboard.pbix
-
-│
-
-├── screenshots/
-
-│   ├── overview\_dashboard.png
-
-│   └── retention\_analysis.png
-
-│
-
-└── README.md
-
-```
-
-
-
-\---
-
-
 
 \## 🚀 Future Scope
 
